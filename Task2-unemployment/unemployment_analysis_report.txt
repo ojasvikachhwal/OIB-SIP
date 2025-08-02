@@ -1,0 +1,34 @@
+UNEMPLOYMENT ANALYSIS REPORT
+==================================================
+Generated on: 2025-08-01 00:25:00
+
+DATASET OVERVIEW
+--------------------
+Total records: 1007
+Date range: 2019-05-31 to 2020-10-31
+Number of regions: 28
+Number of areas: 7
+
+KEY FINDINGS
+--------------------
+1. COVID-19 Impact:
+   - Pre-COVID average unemployment: 9.48%
+   - During COVID average unemployment: 15.31%
+   - Increase: 5.82 percentage points
+   - Percentage increase: 61.4%
+
+2. Regional Analysis:
+   - Highest unemployment: Tripura (27.48%)
+   - Lowest unemployment: Meghalaya (4.55%)
+
+3. Temporal Trends:
+   - Peak unemployment month: 2020-05 (24.31%)
+   - Lowest unemployment month: 2020-10 (8.03%)
+
+RECOMMENDATIONS
+--------------------
+1. Focus on regions with highest unemployment rates for targeted interventions
+2. Implement policies to support labor force participation
+3. Develop region-specific employment generation programs
+4. Monitor and address seasonal unemployment patterns
+5. Strengthen social safety nets for vulnerable populations
